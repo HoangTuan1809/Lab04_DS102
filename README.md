@@ -16,8 +16,11 @@ Phân loại ảnh X-quang phổi (NORMAL / PNEUMONIA) bằng SVM tuyến tính,
   + Recall: 0.9974
   + F1-score: 0.8021
 - Assignment_04:
-||SVM sklearn|SVM numpy|
-|---|---|---|
-|Precision|0.7151|0.6707|
-|Recall|0.9897|0.9974|
-|F1-score|0.8310|0.8021|
+  * SVM sklearn:
+    + Precision: 0.7161
+    + Recall: 0.9897
+    + F1-score: 0.8310
+  * SVM numpy:
+    + Precision: 0.6707
+    + Recall: 0.9974
+    + F1-score: 0.8021
